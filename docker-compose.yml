@@ -1,0 +1,10 @@
+services:
+  vikunja:
+    image: vikunja/vikunja
+    ports:
+      - "3456:3456"
+    environment:
+      VIKUNJA_SERVICE_PUBLICURL: http://localhost:3456
+    volumes:
+      - ./vikunja-data:/db
+      - ./vikunja-files:/app/vikunja/files

@@ -1,0 +1,9 @@
+# Secrets — never commit
+.env
+
+# Node
+node_modules/
+
+# Vikunja local data (mounted by docker-compose)
+vikunja-data/
+vikunja-files/
